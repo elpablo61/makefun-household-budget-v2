@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Prasetyo — Anggaran Keluarga Prasetyo</title>
+<meta name="description" content="Anggaran bulanan Keluarga Prasetyo: pemasukan, pengeluaran, tabungan, tagihan dan laporan — semua tercatat rapi, semua kontrol berfungsi.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#/"><span class="brand-mark">🐖</span><span>Dompet Prasetyo<small>Anggaran Keluarga Prasetyo &middot; Nov 2026</small></span></a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#/">Dashboard</a>
+      <a href="#/transaksi">Transaksi</a>
+      <a href="#/anggaran">Anggaran</a>
+      <a href="#/tujuan">Tujuan</a>
+      <a href="#/tagihan">Tagihan</a>
+      <a href="#/laporan">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main id="page" aria-live="polite"></main>
+<footer>
+  Dompet Prasetyo &middot; Anggaran Keluarga Prasetyo, Bintaro &middot; Data tersimpan di perangkat ini (localStorage) &middot; Semua angka dalam Rupiah, November 2026
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <h2 id="modal-title">Form</h2>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="modal-cancel" type="button">Batal</button>
+      <button class="btn" id="modal-save" type="button">Simpan</button>
+    </div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
